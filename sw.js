@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it opens without a connection. It never sees the records.
 // make.mjs fills in the version, which changes whenever any file does.
-const PREFIX = "finance-calendar-app-", CACHE = PREFIX + "50277b52137b";
+const PREFIX = "finance-calendar-app-", CACHE = PREFIX + "d88f3da0c65f";
 const FILES = ["./", "manifest.webmanifest", "icon-192.png", "icon-512.png", "icon-maskable.png", "apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {
